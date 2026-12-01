@@ -198,6 +198,6 @@ ORDER BY en_comun DESC
 
 ---
 
-## 👩‍💻 Autora
+## 👩‍💻 Autores
 
-**Stephanie**: Bases de Datos Avanzadas, Parcial 2.
+**Stephanie Bayona Jimbo, Oswaldo Lucio e Isaac Padilla**: Bases de Datos Avanzadas, Proyecto Final.
